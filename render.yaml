@@ -14,10 +14,12 @@ services:
     envVars:
       - key: SPRING_PROFILES_ACTIVE
         value: prod
+      - key: JAVA_TOOL_OPTIONS
+        value: -Xmx512m
       - key: VERDEX_JWT_SECRET
         generateValue: true
       - key: VERDEX_CORS_ALLOWED_ORIGINS
-        value: https://fintech-app-nine-tan.vercel.app,http://localhost:5174,http://localhost:5173
+        value: "https://fintech-app-nine-tan.vercel.app,http://localhost:5174,http://localhost:5173"
       - key: DATABASE_URL
         fromDatabase:
           name: verdex-db
