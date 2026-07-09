@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: verdex-postgres
+    environment:
+      POSTGRES_DB: verdex
+      POSTGRES_USER: verdex
+      POSTGRES_PASSWORD: verdex
+    ports:
+      - "5432:5432"
+    volumes:
+      - verdex_pg_data:/var/lib/postgresql/data
+
+volumes:
+  verdex_pg_data:
