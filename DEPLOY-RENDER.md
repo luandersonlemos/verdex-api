@@ -118,7 +118,9 @@ Se preferir criar na mão:
 
 | Problema | Solução |
 |----------|---------|
-| Build falha no Docker | Veja os logs no Render; rode `mvn test` localmente |
+| `Failed deploy` com Docker | Confirme push do commit com fix do JAR; veja Logs |
+| `COPY failed: multiple sources` | Corrigido no Dockerfile (`app.jar` único) |
+| Build falha no Render free | GitHub Actions publica imagem em `ghcr.io` como fallback |
 | CORS error no browser | Confirme `VERDEX_CORS_ALLOWED_ORIGINS` com a URL da Vercel |
 | API lenta na 1ª req | Normal no plano free (cold start) |
 | Login ok mas dados mock | `VITE_API_URL` errada na Vercel — faça redeploy |
